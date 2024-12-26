@@ -1,0 +1,1 @@
+2024-12-24 20:05:29.944 [lettuce-nioEventLoop-4-2] WARN  io.lettuce.core.protocol.ConnectionWatchdog - Cannot reconnect to [127.0.0.1:6388]: Connection refused: no further information: /127.0.0.1:6388
